@@ -5,7 +5,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Victorius Novus, Der Brüllende Gladiator</Text>
+                <Text>Victorius Novus, Der Brüllende Gladiator &#128044</Text>
                 <LineId>1600000144</LineId> <!-- <GUID>1600000144</GUID> -->
             </Text>
             <!-- Description -->
@@ -26,7 +26,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Wütender Löwe</Text>
+                <Text>Wütender Löwe &#128044</Text>
                 <LineId>1600000583</LineId> <!-- <GUID>1600000583</GUID> -->
             </Text>
             <!-- Description -->
@@ -47,7 +47,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Wojtecus, Adoptierter Persischer Kriegbär</Text>
+                <Text>Wojtecus, Adoptierter Persischer Kriegbär &#128044</Text>
                 <LineId>1600000590</LineId> <!-- <GUID>1600000590</GUID> -->
             </Text>
             <!-- Description -->
@@ -68,7 +68,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Tridentinus, Der Ruhmreiche Dreizack</Text>
+                <Text>Tridentinus, Der Ruhmreiche Dreizack &#128044</Text>
                 <LineId>1600000597</LineId> <!-- <GUID>1600000597</GUID> -->
             </Text>
             <!-- Description -->
@@ -89,7 +89,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Blutsüchtiger Hai</Text>
+                <Text>Blutsüchtiger Hai &#128044</Text>
                 <LineId>1600000604</LineId> <!-- <GUID>1600000604</GUID> -->
             </Text>
             <!-- Description -->
@@ -110,7 +110,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Uernos, Der Nordische Jäger</Text>
+                <Text>Uernos, Der Nordische Jäger &#128044</Text>
                 <LineId>1600000610</LineId> <!-- <GUID>1600000604</GUID> -->
             </Text>
             <!-- Description -->
