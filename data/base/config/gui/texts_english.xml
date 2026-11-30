@@ -5,7 +5,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Victorius Novus, The Roaring Gladiator &#128044</Text>
+                <Text>Victorius Novus, The Roaring Gladiator</Text>
                 <LineId>1600000144</LineId> <!-- <GUID>1600000144</GUID> -->
             </Text>
             <!-- Description -->
@@ -26,7 +26,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Furious Lion &#128044</Text>
+                <Text>Furious Lion</Text>
                 <LineId>1600000583</LineId> <!-- <GUID>1600000583</GUID> -->
             </Text>
             <!-- Description -->
@@ -47,7 +47,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Wojtecus, Adopted Persian War Bear &#128044</Text>
+                <Text>Wojtecus, Adopted Persian War Bear</Text>
                 <LineId>1600000590</LineId> <!-- <GUID>1600000590</GUID> -->
             </Text>
             <!-- Description -->
@@ -68,7 +68,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Tridentinus, The Glorious Trident &#128044</Text>
+                <Text>Tridentinus, The Glorious Trident</Text>
                 <LineId>1600000597</LineId> <!-- <GUID>1600000597</GUID> -->
             </Text>
             <!-- Description -->
@@ -89,7 +89,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Bloodthirsty Shark &#128044</Text>
+                <Text>Bloodthirsty Shark</Text>
                 <LineId>1600000604</LineId> <!-- <GUID>1600000604</GUID> -->
             </Text>
             <!-- Description -->
@@ -110,7 +110,7 @@
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
-                <Text>Uernos, The Nordic Hunter &#128044</Text>
+                <Text>Uernos, The Nordic Hunter</Text>
                 <LineId>1600000610</LineId> <!-- <GUID>1600000604</GUID> -->
             </Text>
             <!-- Description -->
