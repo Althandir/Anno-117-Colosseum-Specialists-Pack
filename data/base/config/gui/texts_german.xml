@@ -1,6 +1,6 @@
 <ModOps>
 
-    <!-- Specialist AE-Collo-Gladiator-L -->
+    <!-- Specialist Colo-Gladi-Roman-L -->
     <Group>
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
@@ -21,7 +21,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist AE-Collo-Lion-L -->
+    <!-- Specialist Colo-Lion-L -->
     <Group>
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
@@ -42,7 +42,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist AE-Collo-Bear-L -->
+    <!-- Specialist Colo-Bear-L -->
     <Group>
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
@@ -63,7 +63,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist AE-Collo-Trident-L -->
+    <!-- Specialist Colo-Gladi-Trident-L -->
     <Group>
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
@@ -84,7 +84,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist AE-Collo-Shark-L -->
+    <!-- Specialist Colo-Shark-L -->
     <Group>
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->
@@ -105,7 +105,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist AE-Collo-Celt-Gladiator-L -->
+    <!-- Specialist Colo-Gladi-Celt-L -->
     <Group>
         <ModOp Add="/TextExport/Texts">
             <!-- Title -->

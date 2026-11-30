@@ -1,0 +1,169 @@
+<ModOps>
+  <!-- Item Definition GUID:1600000610 - 1600000612 | LineID:1600000610 - 1600000612 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>ItemWithBoost</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000610</GUID>
+            <Name>Specialist Colo-Gladi-Celt-L</Name>
+            <IconFilename>data/base/graphics/icons/Colosseum-Pack/Colo-Gladi-Celt-L.png</IconFilename>
+            <InfoDescription>1600000611</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>ObjectsInArea</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000611</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>3621</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Diplomacy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Gladiators"/></TradePrice>
+            <BarkPool>83302</BarkPool> <!-- <GUID>83302</GUID> -->
+            <Rarity>Legendary</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000610</OasisId>
+          </Text>
+
+          <ItemWithBoost>
+            <BoostCondition>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <!-- Condition - Bear in same Building -->
+                  <Condition>
+                    <Template>ConditionItemUsed</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionItemUsed>
+                        <TargetItem>1600000590</TargetItem> <!-- <GUID>1600000590</GUID> -->
+                        <ItemAmount>1</ItemAmount>
+                        <ItemCountCalculation>InSameObject</ItemCountCalculation>
+                      </ConditionItemUsed>
+                      <ObjectFilter>
+                        <UseContextObjects>1</UseContextObjects>
+                      </ObjectFilter>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
+            </BoostCondition>
+            <BoostBuffs>
+              <Item>
+                <GUID>1600000612</GUID>
+              </Item>
+            </BoostBuffs>
+            <BoostHint>1600000612</BoostHint>
+          </ItemWithBoost>
+
+        </Values>
+
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000611</GUID>
+            <Name>Specialist Colo-Gladi-Celt-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Colosseum-Pack/Colo-Gladi-Celt-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000610</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Money>
+                <AmountOrPercent>
+                  <Value>750</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value>1500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
+              <Health>
+                <AmountOrPercent>
+                  <Value>750</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Health>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Boosted Buff Definitions-->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000612</GUID>
+            <Name>Specialist Colo-Gladi-Celt-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Colosseum-Pack/Colo-Gladi-Celt-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000610</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Money>
+                <AmountOrPercent>
+                  <Value>1500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value>3000</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
+              <Health>
+                <AmountOrPercent>
+                  <Value>1500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Health>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+</ModOps>
+
+

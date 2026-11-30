@@ -1,0 +1,167 @@
+<ModOps>
+  <!-- Item Definition GUID:1600000597 - 1600000599 | LineID:1600000597 - 1600000599 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>ItemWithBoost</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000597</GUID>
+            <Name>Specialist Colo-Gladi-Trident-L</Name>
+            <IconFilename>data/base/graphics/icons/Colosseum-Pack/Colo-Gladi-Trident-L.png</IconFilename>
+            <InfoDescription>1600000598</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>ObjectsInArea</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000598</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>3621</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Diplomacy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Gladiators"/></TradePrice>
+            <BarkPool>83302</BarkPool> <!-- <GUID>83302</GUID> -->
+            <Rarity>Legendary</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000597</OasisId>
+          </Text>
+
+          <ItemWithBoost>
+            <BoostCondition>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <!-- Condition - Shark in same Building -->
+                  <Condition>
+                    <Template>ConditionItemUsed</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionItemUsed>
+                        <TargetItem>1600000604</TargetItem> <!-- <GUID>1600000604</GUID> -->
+                        <ItemAmount>1</ItemAmount>
+                        <ItemCountCalculation>InSameObject</ItemCountCalculation>
+                      </ConditionItemUsed>
+                      <ObjectFilter>
+                        <UseContextObjects>1</UseContextObjects>
+                      </ObjectFilter>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
+            </BoostCondition>
+            <BoostBuffs>
+              <Item>
+                <GUID>1600000599</GUID>
+              </Item>
+            </BoostBuffs>
+            <BoostHint>1600000599</BoostHint>
+          </ItemWithBoost>
+
+        </Values>
+
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000598</GUID>
+            <Name>Specialist Colo-Gladi-Trident-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Colosseum-Pack/Colo-Gladi-Trident-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000597</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Happiness>
+                <AmountOrPercent>
+                  <Value>500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Happiness>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value>1250</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
+              <FireSafety>
+                <AmountOrPercent>
+                  <Value>1250</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </FireSafety>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Boosted Buff Definitions-->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000599</GUID>
+            <Name>Specialist Colo-Gladi-Trident-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Colosseum-Pack/Colo-Gladi-Trident-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000597</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Happiness>
+                <AmountOrPercent>
+                  <Value>1000</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Happiness>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value>2500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
+              <FireSafety>
+                <AmountOrPercent>
+                  <Value>2500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </FireSafety>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+</ModOps>
