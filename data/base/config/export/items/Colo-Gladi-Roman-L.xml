@@ -94,19 +94,19 @@
             <AdditionalAttributes>
               <Happiness>
                 <AmountOrPercent>
-                  <Value>750</Value>
+                  <Value>375</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Happiness>
               <Money>
                 <AmountOrPercent>
-                  <Value>750</Value>
+                  <Value>375</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>1500</Value>
+                  <Value>1000</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
@@ -138,19 +138,19 @@
             <AdditionalAttributes>
               <Happiness>
                 <AmountOrPercent>
-                  <Value>1500</Value>
+                  <Value>750</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Happiness>
               <Money>
                 <AmountOrPercent>
-                  <Value>1500</Value>
+                  <Value>750</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>3000</Value>
+                  <Value>2000</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>

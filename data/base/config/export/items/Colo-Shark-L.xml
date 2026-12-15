@@ -109,25 +109,25 @@
             <AdditionalAttributes>
               <Money>
                 <AmountOrPercent>
-                  <Value>1250</Value>
+                  <Value>1000</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>750</Value>
+                  <Value>500</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
               <Belief>
                 <AmountOrPercent>
-                  <Value>750</Value>
+                  <Value>375</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Belief>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>250</Value>
+                  <Value>125</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
@@ -159,25 +159,25 @@
             <AdditionalAttributes>
               <Money>
                 <AmountOrPercent>
-                  <Value>2500</Value>
+                  <Value>2000</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>1500</Value>
+                  <Value>1000</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
               <Belief>
                 <AmountOrPercent>
-                  <Value>1500</Value>
+                  <Value>750</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Belief>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>500</Value>
+                  <Value>250</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
