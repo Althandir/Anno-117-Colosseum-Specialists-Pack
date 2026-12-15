@@ -109,13 +109,13 @@
             <AdditionalAttributes>
               <Happiness>
                 <AmountOrPercent>
-                  <Value>500</Value>
+                  <Value>250</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Happiness>
               <FireSafety>
                 <AmountOrPercent>
-                  <Value>500</Value>
+                  <Value>250</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </FireSafety>
@@ -127,13 +127,13 @@
               </Prestige>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>500</Value>
+                  <Value>250</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
               <Belief>
                 <AmountOrPercent>
-                  <Value>500</Value>
+                  <Value>250</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Belief>
@@ -165,13 +165,13 @@
             <AdditionalAttributes>
               <Happiness>
                 <AmountOrPercent>
-                  <Value>1000</Value>
+                  <Value>500</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Happiness>
               <FireSafety>
                 <AmountOrPercent>
-                  <Value>1000</Value>
+                  <Value>500</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </FireSafety>
@@ -183,13 +183,13 @@
               </Prestige>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>1000</Value>
+                  <Value>500</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
               <Belief>
                 <AmountOrPercent>
-                  <Value>1000</Value>
+                  <Value>500</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Belief>
