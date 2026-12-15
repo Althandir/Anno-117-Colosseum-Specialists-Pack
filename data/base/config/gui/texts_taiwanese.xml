@@ -1,8 +1,6 @@
 <ModOps>
 
     <!-- Specialist Colo-Gladi-Roman-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Victorius Novus, The Roaring Gladiator</Text>
@@ -18,12 +16,8 @@
                 <Text>He wants to surpass a real lion with his roar! &#xD;(Furious Lion in same Officium / Villa)</Text>
                 <LineId>1600000146</LineId> 
             </Text>
-        </ModOp>
-    </Group>
 
     <!-- Specialist Colo-Lion-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Furious Lion</Text>
@@ -39,12 +33,8 @@
                 <Text>Helpless sheep are the perfect diet for lions. &#xD;(3x Sheep pastures on Island)</Text>
                 <LineId>1600000585</LineId> 
             </Text>
-        </ModOp>
-    </Group>
 
     <!-- Specialist Colo-Bear-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Wojtecus, Adopted Persian War Bear</Text>
@@ -60,12 +50,8 @@
                 <Text>Often escapes from its enclosure and loves to mingle with the Legionnaires. &#xD;(2x Barracks on Island)</Text>
                 <LineId>1600000592</LineId> 
             </Text>
-        </ModOp>
-    </Group>
 
     <!-- Specialist Colo-Gladi-Trident-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Tridentinus, The Glorious Trident</Text>
@@ -81,12 +67,8 @@
                 <Text>Wants to battle aquatic creatures. &#xD;(Bloodthirsty Shark in same Officium / Villa)</Text>
                 <LineId>1600000599</LineId> 
             </Text>
-        </ModOp>
-    </Group>
 
     <!-- Specialist Colo-Shark-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Bloodthirsty Shark</Text>
@@ -102,12 +84,8 @@
                 <Text>Fish should keep the shark appeased. &#xD;(8x Fisheries on Island)</Text>
                 <LineId>1600000606</LineId> 
             </Text>
-        </ModOp>
-    </Group>
 
     <!-- Specialist Colo-Gladi-Celt-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
             <!-- Title -->
             <Text>
                 <Text>Uernos, The Nordic Hunter</Text>
@@ -123,6 +101,4 @@
                 <Text>Longs to fight a bear from another land. &#xD;(Persian Bear in same Officium / Villa)</Text>
                 <LineId>1600000612</LineId> 
             </Text>
-        </ModOp>
-    </Group>
 </ModOps>
