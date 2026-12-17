@@ -107,30 +107,24 @@
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Happiness>
-                <AmountOrPercent>
-                  <Value>250</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Happiness>
-              <Prestige>
-                <AmountOrPercent>
-                  <Value>1000</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Prestige>
-              <Knowledge>
-                <AmountOrPercent>
-                  <Value>250</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Knowledge>
               <Health>
                 <AmountOrPercent>
-                  <Value>250</Value>
+                  <Value>600</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Health>
+              <Money>
+                <AmountOrPercent>
+                  <Value>500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value>750</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>
@@ -157,30 +151,30 @@
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Happiness>
+              <Health>
                 <AmountOrPercent>
-                  <Value>500</Value>
+                  <Value>1200</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Happiness>
+              </Health>
+              <Money>
+                <AmountOrPercent>
+                  <Value>1000</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>2000</Value>
+                  <Value>1500</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>500</Value>
+                  <Value>3000</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
-              <Health>
-                <AmountOrPercent>
-                  <Value>500</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Health>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>
@@ -192,4 +186,5 @@
   </Group>
 
 </ModOps>
+
 
