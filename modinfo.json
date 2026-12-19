@@ -68,10 +68,12 @@
   {
     "TradePrice_Gladiators":
     {
+      "label": "Tradeprice for Gladiator Specialists",
       "default": "800000"
     },
     "TradePrice_Animals":
     {
+      "label": "Tradeprice for Animal Specialists",
       "default": "400000"
     }
   }
